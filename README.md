@@ -12,6 +12,6 @@ IT academy student building games, websites & animations.
 
 ## 📬 Find me
 [![Instagram](https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://instagram.com/k._.mark0)
-[![TikTok](https://img.shields.io/badge/TikTok-0d1117?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@Ryth1m)
+[![TikTok](https://img.shields.io/badge/TikTok-0d1117?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@ryth1m)
 [![Discord](https://img.shields.io/badge/Discord-0d1117?style=for-the-badge&logo=discord&logoColor=5865F2)](markoitzmrh)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/marko-knezevic-dev)
