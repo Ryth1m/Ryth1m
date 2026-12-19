@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hey, I'm Marko 👋
 
-<!--
-**Ryth1m/Ryth1m** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python dev & voice actor from Serbia 🇷🇸
+IT academy student building games, websites & animations.
 
-Here are some ideas to get you started:
+## 🛠️ What I make
+- **blipbox**: [The website that you can draw on and send me anonymous messages and drawings]
+- **More soon**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧰 Stack
+![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
+![HTML](https://img.shields.io/badge/HTML-0d1117?style=for-the-badge&logo=html5&logoColor=E34F26)
+
+## 📬 Find me
+Instagram: @k._.mark0
+Tiktok: @Ryth1m
